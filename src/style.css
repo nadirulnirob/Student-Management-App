@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#172033;background:#f5f7fb;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px}
+button,input,select{font:inherit}
+.app-shell{max-width:1440px;margin:0 auto;padding:0 48px 28px}
+.topbar{height:82px;display:flex;align-items:center;gap:12px;border-bottom:1px solid #e8ebf2}
+.brand-mark{width:42px;height:42px;border-radius:13px;background:#e9edff;color:#4f5fe8;display:grid;place-items:center}
+.topbar strong{display:block;font-family:'Plus Jakarta Sans';font-size:17px;letter-spacing:-.4px}
+.topbar span{display:block;font-size:11px;color:#8992a5;margin-top:2px}
+.topbar-tag{margin-left:auto;font-size:10px;font-weight:800;letter-spacing:1.1px;color:#69748b;background:#edf0f6;padding:8px 12px;border-radius:20px}
+.welcome{display:flex;justify-content:space-between;align-items:center;padding:38px 0 30px}
+.eyebrow{font-size:10px;letter-spacing:1.8px;font-weight:800;color:#6875e8;margin:0 0 9px}
+h1,h2,h3,p{margin-top:0}
+h1{font-family:'Plus Jakarta Sans';font-size:30px;letter-spacing:-1.2px;margin-bottom:7px}
+.subtitle{color:#818ba0;font-size:14px;margin:0}
+.total-card{display:flex;align-items:center;gap:13px;background:#fff;border:1px solid #e9ecf3;border-radius:14px;padding:14px 20px;min-width:175px;box-shadow:0 4px 18px #28365b08}
+.total-icon{width:40px;height:40px;border-radius:12px;background:#edf0ff;color:#5866e9;display:grid;place-items:center}
+.total-card span{font-size:11px;color:#8992a5;display:block}
+.total-card strong{font-family:'Plus Jakarta Sans';font-size:22px;display:block;margin-top:2px}
+.content-grid{display:grid;grid-template-columns:320px minmax(0,1fr);gap:22px;align-items:start}
+.panel{background:#fff;border:1px solid #e9ecf3;border-radius:16px;box-shadow:0 5px 22px #28365b08}
+.form-panel{padding:23px}
+.panel-heading{display:flex;align-items:center;gap:11px;margin-bottom:23px}
+.heading-icon{width:38px;height:38px;border-radius:11px;background:#edf0ff;color:#5866e9;display:grid;place-items:center}
+.panel h2{font-family:'Plus Jakarta Sans';font-size:16px;letter-spacing:-.3px;margin:0 0 4px}
+.panel-heading p,.list-header p{font-size:11px;color:#929bad;margin:0}
+form label{display:block;font-size:11px;font-weight:700;color:#4d5870;margin:15px 0 7px}
+form input,form select{width:100%;height:43px;border:1px solid #e3e7ef;border-radius:9px;padding:0 12px;color:#29344a;background:#fff;outline:none;font-size:12px;transition:.2s}
+form input:focus,form select:focus,.search-box:focus-within{border-color:#7984ef;box-shadow:0 0 0 3px #6875e817}
+input::placeholder{color:#aab1bf}
+.primary-btn,.cancel-btn{width:100%;height:44px;border:0;border-radius:9px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:12px;cursor:pointer;transition:.2s}
+.primary-btn{background:#5968e9;color:#fff;margin-top:23px;box-shadow:0 5px 12px #5968e933}
+.primary-btn:hover{background:#4655d5;transform:translateY(-1px)}
+.cancel-btn{background:#f2f4f8;color:#68738a;margin-top:9px}
+.privacy-note{font-size:10px;color:#9aa2b1;text-align:center;margin:17px 0 0}
+.list-panel{padding:24px;min-height:400px}
+.list-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:19px}
+.list-header h2{font-size:17px}
+.count-pill{font-size:10px;font-weight:700;color:#5968e9;background:#eef0ff;border-radius:20px;padding:7px 11px}
+.search-box{height:43px;border:1px solid #e6e9f0;border-radius:9px;display:flex;align-items:center;gap:10px;padding:0 12px;color:#929bad;margin-bottom:18px}
+.search-box input{border:0;outline:0;flex:1;min-width:0;font-size:12px;color:#29344a;background:transparent}
+.clear-search{border:0;background:transparent;color:#8b94a5;cursor:pointer;padding:3px;display:grid;place-items:center}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap}
+th{font-size:9px;letter-spacing:.7px;color:#9aa2b1;font-weight:800;padding:13px 12px;border-bottom:1px solid #edf0f5}
+td{font-size:11px;color:#6e788c;padding:14px 12px;border-bottom:1px solid #f0f2f6}
+tbody tr:last-child td{border-bottom:0}
+.student-cell{display:flex;align-items:center;gap:9px;color:#29344a}
+.student-cell strong{font-size:11px}
+.avatar{width:29px;height:29px;border-radius:9px;background:#eef0ff;color:#5968e9;display:grid;place-items:center;font-size:11px;font-weight:800}
+.department-tag{background:#f0f3f8;color:#657087;border-radius:6px;padding:5px 8px;font-size:10px}
+.actions{display:flex;gap:6px}
+.icon-btn{width:29px;height:29px;border:0;border-radius:7px;display:grid;place-items:center;cursor:pointer;transition:.2s}
+.edit-btn{background:#edf0ff;color:#5968e9}.edit-btn:hover{background:#dfe4ff}
+.delete-btn{background:#fff0f0;color:#e35d68}.delete-btn:hover{background:#ffe0e2}
+.list-footer{border-top:1px solid #edf0f5;padding-top:15px;margin-top:9px;font-size:10px;color:#929bad}
+.list-footer strong{color:#58637a}
+.empty-state{text-align:center;padding:48px 15px 43px}
+.empty-icon{width:48px;height:48px;margin:0 auto 12px;border-radius:15px;background:#f0f2ff;color:#6672e8;display:grid;place-items:center}
+.empty-state h3{font-family:'Plus Jakarta Sans';font-size:14px;margin-bottom:5px}
+.empty-state p{font-size:11px;color:#929bad;margin:0}
+footer{text-align:center;padding-top:30px;color:#a0a7b5;font-size:10px}
+footer span{padding:0 6px}
+@media(max-width:1000px){.app-shell{padding:0 25px 25px}.content-grid{grid-template-columns:280px minmax(0,1fr);gap:15px}.list-panel{padding:19px}.form-panel{padding:19px}}
+@media(max-width:760px){.app-shell{padding:0 16px 24px}.welcome{align-items:flex-start;gap:18px;flex-direction:column;padding:29px 0 22px}h1{font-size:25px}.total-card{width:100%}.content-grid{grid-template-columns:1fr}.form-panel{order:0}.list-panel{order:1}.topbar{height:70px}.topbar-tag{font-size:8px;padding:7px 9px}}
+@media(max-width:480px){.list-panel{padding:15px}.form-panel{padding:18px}.list-header{align-items:flex-start;gap:8px}.count-pill{white-space:nowrap}th,td{padding:12px 9px}.topbar-tag{letter-spacing:.4px}}
